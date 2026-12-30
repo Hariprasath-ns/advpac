@@ -1,0 +1,91 @@
+{
+  "users": [
+    {
+      "name": "Hariprasath",
+      "email": "hariprasathns25804@gmail.com",
+      "password": "258963",
+      "id": "AmKz9C0E6b0"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "AmKz9C0E6b0",
+      "items": [
+        {
+          "id": "apple",
+          "name": "Kashmir Apples",
+          "price": 180,
+          "quantity": 1
+        },
+        {
+          "id": "banana",
+          "name": "Fresh Bananas",
+          "price": 60,
+          "quantity": 1
+        }
+      ],
+      "total": 240,
+      "date": "2026-12-29T10:38:17.169Z",
+      "id": "RaZomgRPClQ"
+    }
+  ],
+  "products": [
+    {
+      "id": "apple",
+      "name": "Kashmir Apples",
+      "category": "Fruits",
+      "price": 180,
+      "stock": 24,
+      "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": "banana",
+      "name": "Fresh Bananas",
+      "category": "Fruits",
+      "price": 60,
+      "stock": 39,
+      "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": "tomato",
+      "name": "Farm Tomatoes",
+      "category": "Vegetables",
+      "price": 38,
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": "spinach",
+      "name": "Baby Spinach",
+      "category": "Vegetables",
+      "price": 32,
+      "stock": 18,
+      "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": "milk",
+      "name": "Farm Fresh Milk",
+      "category": "Dairy",
+      "price": 34,
+      "stock": 30,
+      "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": "oats",
+      "name": "Rolled Oats",
+      "category": "Grains",
+      "price": 145,
+      "stock": 16,
+      "image": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "id": "almonds",
+      "name": "Roasted Almonds",
+      "category": "Snacks",
+      "price": 220,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=700&q=80"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
